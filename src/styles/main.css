@@ -1,14 +1,30 @@
+/* VARIABLES */
+:root {
+  /* FONT */
+  --FF: Arial, sans-serif;
+  /* COLORS */
+  --BGCOLOR: #f4f4f4;
+  --LIGHT-COLOR: #ffffff;
+  --PRIMARY-COLOR: #1c4660;
+  --SECONDARY-COLOR: #35424a;
+  /* GENERAL */
+  --PADDING: 10px;
+  --MARGIN: 5px;
+  --BORDER_RADIUS: 3px;
+}
+
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--FF);
   line-height: 1.6;
   margin: 0;
   padding: 0;
-  background-color: #f4f4f4;
+  background-color: var(--BGCOLOR);
+  min-height: 100vh;
 }
 
 header {
-  background: #35424a;
-  color: #ffffff;
+  background: var(--SECONDARY-COLOR);
+  color: var(--LIGHT-COLOR);
   padding: 20px 0;
   text-align: center;
   text-transform: uppercase;
@@ -16,7 +32,7 @@ header {
 }
 
 header p {
-  color: #ffffff;
+  color: var(--LIGHT-COLOR);
 }
 
 .container {
@@ -31,7 +47,7 @@ h1 {
 }
 
 h2 {
-  color: #35424a;
+  color: var(--SECONDARY-COLOR);
 }
 
 h3 {
@@ -42,7 +58,7 @@ h3 {
 section {
   padding: 20px;
   margin: 20px;
-  background: #ffffff;
+  background: var(--LIGHT-COLOR);
   border-radius: 5px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
@@ -88,11 +104,11 @@ li p::before {
   flex-wrap: wrap;
 }
 #skills li {
-  background: #1c4660;
-  color: #ffffff;
-  padding: 10px;
-  margin: 5px;
-  border-radius: 3px;
+  background: var(--PRIMARY-COLOR);
+  color: var(--LIGHT-COLOR);
+  padding: var(--PADDING);
+  margin: var(--MARGIN);
+  border-radius: var(--BORDER_RADIUS);
   flex: 1 1 calc(33.333% - 10px);
   box-sizing: border-box;
   max-width: 200px;
@@ -107,10 +123,10 @@ li p::before {
   flex-wrap: wrap;
 }
 #certifications li {
-  color: #1c4660;
-  padding: 10px;
-  margin: 5px;
-  border-radius: 3px;
+  color: var(--PRIMARY-COLOR);
+  padding: var(--PADDING);
+  margin: var(--MARGIN);
+  border-radius: var(--BORDER_RADIUS);
   flex: 1 1 calc(50% - 10px);
   box-sizing: border-box;
   max-width: 500px;
@@ -126,9 +142,9 @@ li p::before {
 }
 #projects li {
   background: #e2e2e2;
-  padding: 10px;
-  margin: 5px;
-  border-radius: 3px;
+  padding: var(--PADDING);
+  margin: var(--MARGIN);
+  border-radius: var(--BORDER_RADIUS);
   flex: 1 1 calc(50% - 10px);
   box-sizing: border-box;
   max-width: 500px;
@@ -136,19 +152,19 @@ li p::before {
 
 #projects li p:last-child::before {
   content: " ";
-  color: #1c4660;
+  color: var(--PRIMARY-COLOR);
 }
 
 footer {
   text-align: center;
-  padding: 10px 0;
-  background: #35424a;
-  color: #ffffff;
+  padding: var(--PADDING) 0;
+  background: var(--SECONDARY-COLOR);
+  color: var(--LIGHT-COLOR);
   position: relative;
   bottom: 0;
   width: 100%;
 }
 
 footer p {
-  color: #ffffff;
+  color: var(--LIGHT-COLOR);
 }
